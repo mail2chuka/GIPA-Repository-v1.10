@@ -1,6 +1,6 @@
 # GIPA Reproducibility Repository v1.10
 
-Code and archived results supporting **Planned Priors and Per-Task Predictive Screening for Deadline-Constrained Vehicular Edge Offloading**, manuscript ITS-2026-08-0579 R1.
+Code and archived results supporting **Planned Priors and Per-Task Predictive Screening for Deadline-Constrained Vehicular Edge Offloading**.
 
 Repository: [mail2chuka/GIPA-Repository-v1.10](https://github.com/mail2chuka/GIPA-Repository-v1.10).
 
